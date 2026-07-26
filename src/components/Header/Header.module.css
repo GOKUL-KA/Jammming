@@ -1,0 +1,13 @@
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: #000934;
+}
+
+.heading {
+  color: cornsilk;
+  padding: 0.5rem 0;
+}
