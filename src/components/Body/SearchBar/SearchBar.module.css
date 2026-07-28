@@ -4,7 +4,7 @@
   justify-content: center;
   flex-direction: column;
 
-  padding: 10%;
+  padding: 5rem;
 }
 
 .searchInput{
@@ -29,11 +29,12 @@
 
   width: 10rem;
 
-  margin: 3rem 0;
+  margin-top: 3rem;
   padding: 0.75rem 0; 
 
   border-radius: 1.75rem;
   border: none;
+  box-shadow: 0 0 7px 0px #0f061c;
 
   background-color: #421976;
   color: cornsilk;

@@ -14,3 +14,12 @@
   background-size: cover;
   background-attachment: fixed;
 }
+
+.menus {
+  display: flex;
+  gap: 4rem;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 2rem 0; 
+}
